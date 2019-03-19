@@ -8,7 +8,7 @@
     企业系统，数据可视化平台。
     推荐浏览器：Google Chrome
     
-![antd-umi-sys](![](src/assets/demo_login.png))
+![antd-umi-sys](src/assets/demo_login.png)
 ![antd-umi-sys](src/assets/demo.png)
 ![antd-umi-sys](src/assets/regionalAnalysis.png)
 ![antd-umi-sys](src/assets/vew1.png)

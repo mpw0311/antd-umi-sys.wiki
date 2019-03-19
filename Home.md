@@ -8,11 +8,11 @@
     企业系统，数据可视化平台。
     推荐浏览器：Google Chrome
     
-![antd-umi-sys](src/assets/demo_login.png)
-![antd-umi-sys](src/assets/demo.png)
-![antd-umi-sys](src/assets/regionalAnalysis.png)
-![antd-umi-sys](src/assets/vew1.png)
-![antd-umi-sys](src/assets/d3tree.png)
+![antd-umi-sys](images/demo_login.png)
+![antd-umi-sys](images/demo.png)
+![antd-umi-sys](images/regionalAnalysis.png)
+![antd-umi-sys](images/vew1.png)
+![antd-umi-sys](images/d3tree.png)
 
 ## 技术栈
 + 前端框架：React、umi
